@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Private vulnerability reporting
-    url: https://github.com/{{OWNER}}/{{REPOSITORY}}/security/advisories/new
+    url: https://github.com/hathq/hat-local-inference-manager/security/advisories/new
     about: Report vulnerabilities privately; never put secrets in public issues.
